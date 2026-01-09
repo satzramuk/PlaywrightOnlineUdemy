@@ -10,6 +10,7 @@
     "ng": "ng",
     "start": "ng serve",
     "pageObjects-chrome": "npx playwright test usePageObjects.spec.ts --project=chromium",
+    "pageObjects-chrome-headed": "npx playwright test usePageObjects.spec.ts --project=chromium --headed",
     "pageObjects-firefox": "npx playwright test usePageObjects.spec.ts --project=firefox",
     "pageObjects-all": "npm run pageObjects-chrome && npm run pageObjects-firefox",
     "allure:gen": "allure generate ./allure-results --clean -o ./allure-report",
